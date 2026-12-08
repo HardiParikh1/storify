@@ -1,0 +1,15 @@
+# secrets
+.env
+
+# trained models (download from Google Drive, see README)
+models/*.h5
+
+# python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# notebooks / OS
+.ipynb_checkpoints/
+.DS_Store
